@@ -1,6 +1,6 @@
 # Back-end de FASOPARK (en cours)
 
-La partie de l'application qui travaille avec la base de données.
+**Cette partie de l'application assure le lien dynamique entre les interfaces utilisateur et la base de données MySQL.**. pour plus d'éclaircisement veuillez parcour ce fichier README.md 
 
 ## Nos fichiers
 
