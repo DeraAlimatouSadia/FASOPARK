@@ -29,10 +29,10 @@ La partie de l'application qui travaille avec la base de données.
 
 ## Exemples de formulaires à copier pour continuer le test
 
-### ajout_Catégorie de lieu : `test_categorie_lieu.html`
+### ajout_Catégorie_lieu : `test_categorie_lieu.html`
 
 ~~~html
-<form method="post" action="ajouter_categorie_lieu.php">
+<form method="post" action="ajout_categorie_lieu.php">
   <input type="text" name="libelle" placeholder="Ex : Marché">
   <button type="submit">Ajouter</button>
 </form>
