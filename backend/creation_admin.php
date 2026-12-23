@@ -1,5 +1,5 @@
 /*
-  Salut l'équipe !
+
   J'ai créé ce fichier parce que notre table utilisateur était vide */
 
 <?php
