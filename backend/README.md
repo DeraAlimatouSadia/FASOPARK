@@ -8,7 +8,7 @@ La partie de l'application qui travaille avec la base de données.
 2. `creation_admin.php` : crée le premier administrateur
 3. `traitement_connexion.php` : vérifie le login et le mot de passe
 
-## Pour tester
+## guide pour tester
 
 1. Créez la base `fasopark` et importez le script SQL.
 2. Mettez les fichiers dans `C:\wamp64\www\Gestion_parking`.
