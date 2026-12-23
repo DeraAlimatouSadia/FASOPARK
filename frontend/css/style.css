@@ -1,0 +1,112 @@
+:root {
+    --vert: #0B5D3B;
+    --jaune: #FFC629;
+    --texte: #14201A;
+    --rouge: #A1221C;
+    --gris: #7D8C85;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Barlow', sans-serif;
+    color: var(--texte);
+    background: #F0F4F1;
+}
+
+h1, h2 { font-family: 'Barlow Condensed', sans-serif; line-height: 1.1; }
+
+/* Écran au format téléphone */
+.ecran {
+    max-width: 390px;
+    min-height: 100vh;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    background: var(--vert);
+}
+
+.haut {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 0;
+}
+
+/* Le ticket jaune et ses deux encoches */
+.ticket {
+    position: relative;
+    width: 300px;
+    padding: 24px 32px 22px;
+    text-align: center;
+    background: var(--jaune);
+    border-radius: 10px;
+}
+
+.ticket::before,
+.ticket::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--vert);
+    transform: translateY(-50%);
+}
+
+.ticket::before { left: -13px; }
+.ticket::after  { right: -13px; }
+
+.ticket h1 {
+    font-size: 58px;
+    padding-bottom: 6px;
+    border-bottom: 2px dashed var(--texte);
+}
+
+.ticket p { margin-top: 10px; font-weight: 600; }
+
+/* Partie blanche */
+.carte {
+    background: #fff;
+    border-radius: 20px 20px 0 0;
+    padding: 34px 24px 28px;
+}
+
+.carte h2 { font-size: 34px; margin-bottom: 22px; }
+
+label { display: block; font-weight: 600; margin-bottom: 7px; }
+
+input {
+    width: 100%;
+    height: 56px;
+    padding: 0 18px;
+    margin-bottom: 22px;
+    font: inherit;
+    font-size: 18px;
+    border: 2px solid var(--gris);
+    border-radius: 10px;
+}
+
+button {
+    width: 100%;
+    height: 60px;
+    font: inherit;
+    font-size: 19px;
+    font-weight: 700;
+    color: #fff;
+    background: var(--vert);
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+input:focus-visible,
+button:focus-visible { outline: 3px solid var(--jaune); outline-offset: 2px; }
+
+.erreur, .succes { margin-bottom: 14px; font-weight: 600; }
+.erreur { color: var(--rouge); }
+.succes { color: var(--vert); }
+
+.aide { margin-top: 24px; text-align: center; color: #4F5B55; font-size: 15px; }
