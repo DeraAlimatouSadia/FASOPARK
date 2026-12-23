@@ -7,6 +7,8 @@ La partie de l'application qui travaille avec la base de données.
 1. `connexion_base.php` : se connecte à la base de données
 2. `creation_admin.php` : crée le premier administrateur
 3. `traitement_connexion.php` : vérifie le login et le mot de passe
+4.  `categorie_lieu.php` : ajoute une catégorie de lieu (ex : Marché)
+5. `type_engin.php` : ajoute un type d'engin (ex : Moto)
 
 ## pour tester
 
@@ -20,5 +22,26 @@ La partie de l'application qui travaille avec la base de données.
   <input type="text" name="login" placeholder="Login">
   <input type="password" name="mot_de_passe" placeholder="Mot de passe">
   <button type="submit">Se connecter</button>
+</form>
+~~~
+**Pour les ajouts, même procédure que précédemment : ouvrez le formulaire via `localhost`, puis vérifiez dans la base**
+
+## Exemples de formulaires à copier pour continuer le test
+
+### Catégorie de lieu : `test_categorie_lieu.html`
+
+~~~html
+<form method="post" action="ajouter_categorie_lieu.php">
+  <input type="text" name="libelle" placeholder="Ex : Marché">
+  <button type="submit">Ajouter</button>
+</form>
+~~~
+
+### Type d'engin : `test_type_engin.html`
+
+~~~html
+<form method="post" action="type_engin.php">
+  <input type="text" name="libelle" placeholder="Ex : Moto">
+  <button type="submit">Ajouter</button>
 </form>
 ~~~
