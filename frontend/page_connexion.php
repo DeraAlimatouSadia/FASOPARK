@@ -19,7 +19,7 @@
         <section class="carte">
             <h2>Connexion</h2>
 
-            <form method="post" action="../backend/traitement_connexion.php">
+            <form method="post" action="traitement_connexion.php">
                 <label for="login">Identifiant</label>
                 <input type="text" id="login" name="login" required>
 
